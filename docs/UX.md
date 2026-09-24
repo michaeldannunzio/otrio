@@ -137,6 +137,15 @@ retraction on it and called myself biased.
 > **A search scoped so it cannot surface the counter-evidence returns silence, not absence.**
 > Before concluding "X isn't there", check that the command could have shown you X.
 
+**And the rule Bob set in place of the line I deleted, which is the one to carry:**
+
+> **Verify a correction as hard as the claim.**
+
+A retraction feels like a safe act — it gives something up rather than asserting something — so it
+gets published on thinner evidence than the thing it retracts. Mine reached the house rules before
+anyone had opened the commit. **Nobody is motivated to challenge a self-accusation**, which makes
+it the claim least likely to be checked and therefore the one most worth checking.
+
 **And a caution about self-criticism specifically.** The false conclusion arrived while I was
 being hard on myself, not while I was being confident — I was so willing to believe I had erred
 that I skipped verifying the error. Contrition is not a verification method, and a wrong
@@ -821,10 +830,20 @@ and it would not survive a shorter label or a translation.
 reads *"Big. This is the control a thumb hits under time pressure."* **The control both comments
 describe is the one whose compliance rests on a word length.**
 
-**Recommendation, unchanged by the correction and strengthened by it:**
-`min-width: var(--hit-min)` on `.o-size` — replacing an accidental text-metric floor with the
-intended one. It is a **shared control at every breakpoint**, not an offline-mode fix, so it is
-Bob's to route rather than Howard's to absorb.
+**Landed `0650899`, and the state is exactly half of what I recommended — verified at HEAD.**
+`.o-size` now carries `min-width: var(--hit-min)`, so **sub-48 px targets are structurally
+impossible**. The pairing I asked for did **not** land: `.o-size__label` is still only `font-size`
+and `font-weight`. Howard left it out correctly — Bob's grant was one declaration and *"nothing
+else in the shared control"*, and the label is a different selector on the same control. It is
+recorded at the site as a known trade and is open with Bob.
+
+**So the live trade, stated exactly rather than as I first wrote it:** under squeeze the button
+holds 48 px and the label can **overflow**, not ellipse. That is still the right way round — the
+tap target is the accessibility guarantee and it fails invisibly, while an overflowing label fails
+visibly and self-reports, and the size is carried by the ring glyph and the count regardless. It
+binds in no reachable layout today. **But "touch floor enforced *and* layout intact" is not the
+current state and I should not have written it** — `overflow: hidden; text-overflow: ellipsis` on
+`.o-size__label`, the idiom `.o-pcard__name` already uses, is what would buy the second half.
 
 **It also right-sizes §8.** With a real floor the picker cannot drop under 48 px in any
 arrangement, so the portrait column becomes a comfort improvement rather than the only thing
